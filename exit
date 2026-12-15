@@ -1,0 +1,29 @@
+[33mcommit 4e0db57f1cfa863189ec52df0da24f8bce311c06[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mfeature/task-completion[m[33m)[m
+Author: Sathvik Reddy <sathvikreddymallepalli@gmail.com>
+Date:   Tue Dec 15 09:56:59 2026 +0530
+
+    Added priority dropdown
+
+[33mcommit a829c56313a2fd8588b72c172c046c5ef5472593[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m, [m[1;32mmain[m[33m)[m
+Author: Saiprabhasrumandla <saiprabhasnani@gmail.com>
+Date:   Tue Dec 8 11:49:40 2026 +0530
+
+    Add about.html with a greeting header
+
+[33mcommit 6466e4a4c6c254688e18cb807f75bc81f79e783a[m
+Author: Saiprabhasrumandla <saiprabhasnani@gmail.com>
+Date:   Tue Dec 8 11:44:26 2026 +0530
+
+    updated Taskflow project in index.html style.css
+
+[33mcommit c096f8cc08b8b802fe3ee1de27893feb29482af4[m
+Author: Saiprabhasrumandla <saiprabhasnani@gmail.com>
+Date:   Tue Dec 8 10:11:44 2026 +0530
+
+    added README.md and changed css structure
+
+[33mcommit 0b884c768d5c1823f0a8bffc52d956ef04b57553[m
+Author: Saiprabhasrumandla <saiprabhasnani@gmail.com>
+Date:   Tue Dec 8 09:56:33 2026 +0530
+
+    Intial commit =created TaskFlow project
